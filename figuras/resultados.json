@@ -1,0 +1,451 @@
+{
+ "n_poblados": 1340,
+ "n_vias": 3702,
+ "n_islas": 811,
+ "n_aeropuertos": 22,
+ "extension": {
+  "EPSG:4326 Geografica (WGS84)": [
+   5.5,
+   6.4
+  ],
+  "EPSG:3857 Web Mercator": [
+   614.9,
+   712.1
+  ],
+  "EPSG:32717 UTM 17S": [
+   615.6,
+   706.8
+  ],
+  "LAEA area equivalente (-78.5,-1.5)": [
+   614.6,
+   706.5
+  ]
+ },
+ "tissot": {
+  "EPSG:4326 Geografica": {
+   "Quito": [
+    1.0,
+    0.0
+   ],
+   "Tulcán": [
+    1.0001,
+    0.006
+   ],
+   "Loja": [
+    1.0024,
+    0.139
+   ],
+   "Guayaquil": [
+    1.0007,
+    0.042
+   ],
+   "Pto. Baquerizo M. (Galápagos)": [
+    1.0001,
+    0.007
+   ]
+  },
+  "EPSG:3857 Web Mercator": {
+   "Quito": [
+    1.0,
+    0.0
+   ],
+   "Tulcán": [
+    1.0002,
+    0.0
+   ],
+   "Loja": [
+    1.0049,
+    0.0
+   ],
+   "Guayaquil": [
+    1.0015,
+    0.0
+   ],
+   "Pto. Baquerizo M. (Galápagos)": [
+    1.0002,
+    0.0
+   ]
+  },
+  "EPSG:32717 UTM 17S": {
+   "Quito": [
+    1.0011,
+    0.0
+   ],
+   "Tulcán": [
+    1.0025,
+    0.0
+   ],
+   "Loja": [
+    1.0002,
+    0.0
+   ],
+   "Guayaquil": [
+    0.9996,
+    0.0
+   ],
+   "Pto. Baquerizo M. (Galápagos)": [
+    1.0223,
+    0.0
+   ]
+  },
+  "LAEA area equivalente": {
+   "Quito": [
+    1.0,
+    0.007
+   ],
+   "Tulcán": [
+    1.0,
+    0.026
+   ],
+   "Loja": [
+    1.0,
+    0.029
+   ],
+   "Guayaquil": [
+    1.0,
+    0.011
+   ],
+   "Pto. Baquerizo M. (Galápagos)": [
+    1.0,
+    0.541
+   ]
+  }
+ },
+ "km_red_vial": 27962.0,
+ "coropletico": {
+  "celdas_con_via": 373,
+  "max_km_celda": 215.0,
+  "cortes": [
+   0.0,
+   28.6,
+   59.7,
+   86.9,
+   116.4,
+   215.0
+  ],
+  "mediana_km_celda": 75.1
+ },
+ "provincias": {
+  "01": {
+   "nombre": "Azuay",
+   "capital": "Cuenca",
+   "poblados": 76,
+   "cab_parroquiales": 61,
+   "sedes_mun": 14,
+   "km_via_aprox": 1393.0
+  },
+  "02": {
+   "nombre": "Bolívar",
+   "capital": "Guaranda",
+   "poblados": 26,
+   "cab_parroquiales": 19,
+   "sedes_mun": 6,
+   "km_via_aprox": 685.0
+  },
+  "03": {
+   "nombre": "Cañar",
+   "capital": "Azogues",
+   "poblados": 33,
+   "cab_parroquiales": 26,
+   "sedes_mun": 6,
+   "km_via_aprox": 594.0
+  },
+  "04": {
+   "nombre": "Carchi",
+   "capital": "Tulcán",
+   "poblados": 56,
+   "cab_parroquiales": 26,
+   "sedes_mun": 5,
+   "km_via_aprox": 618.0
+  },
+  "05": {
+   "nombre": "Cotopaxi",
+   "capital": "Latacunga",
+   "poblados": 40,
+   "cab_parroquiales": 33,
+   "sedes_mun": 6,
+   "km_via_aprox": 1145.0
+  },
+  "06": {
+   "nombre": "Chimborazo",
+   "capital": "Riobamba",
+   "poblados": 55,
+   "cab_parroquiales": 45,
+   "sedes_mun": 9,
+   "km_via_aprox": 1019.0
+  },
+  "07": {
+   "nombre": "El Oro",
+   "capital": "Machala",
+   "poblados": 84,
+   "cab_parroquiales": 50,
+   "sedes_mun": 13,
+   "km_via_aprox": 1145.0
+  },
+  "08": {
+   "nombre": "Esmeraldas",
+   "capital": "Esmeraldas",
+   "poblados": 75,
+   "cab_parroquiales": 57,
+   "sedes_mun": 6,
+   "km_via_aprox": 1409.0
+  },
+  "09": {
+   "nombre": "Guayas",
+   "capital": "Guayaquil",
+   "poblados": 54,
+   "cab_parroquiales": 29,
+   "sedes_mun": 24,
+   "km_via_aprox": 2310.0
+  },
+  "10": {
+   "nombre": "Imbabura",
+   "capital": "San Miguel De Ibarra",
+   "poblados": 43,
+   "cab_parroquiales": 36,
+   "sedes_mun": 5,
+   "km_via_aprox": 769.0
+  },
+  "11": {
+   "nombre": "Loja",
+   "capital": "Loja",
+   "poblados": 155,
+   "cab_parroquiales": 78,
+   "sedes_mun": 15,
+   "km_via_aprox": 2527.0
+  },
+  "12": {
+   "nombre": "Los Ríos",
+   "capital": "Babahoyo",
+   "poblados": 30,
+   "cab_parroquiales": 17,
+   "sedes_mun": 12,
+   "km_via_aprox": 1235.0
+  },
+  "13": {
+   "nombre": "Manabí",
+   "capital": "Portoviejo",
+   "poblados": 78,
+   "cab_parroquiales": 56,
+   "sedes_mun": 21,
+   "km_via_aprox": 3238.0
+  },
+  "14": {
+   "nombre": "Morona Santiago",
+   "capital": "Macas",
+   "poblados": 120,
+   "cab_parroquiales": 45,
+   "sedes_mun": 12,
+   "km_via_aprox": 1339.0
+  },
+  "15": {
+   "nombre": "Napo",
+   "capital": "Tena",
+   "poblados": 25,
+   "cab_parroquiales": 20,
+   "sedes_mun": 4,
+   "km_via_aprox": 672.0
+  },
+  "16": {
+   "nombre": "Pastaza",
+   "capital": "Puyo",
+   "poblados": 29,
+   "cab_parroquiales": 17,
+   "sedes_mun": 3,
+   "km_via_aprox": 428.0
+  },
+  "17": {
+   "nombre": "Pichincha",
+   "capital": "Quito",
+   "poblados": 61,
+   "cab_parroquiales": 54,
+   "sedes_mun": 7,
+   "km_via_aprox": 1707.0
+  },
+  "18": {
+   "nombre": "Tungurahua",
+   "capital": "Ambato",
+   "poblados": 53,
+   "cab_parroquiales": 44,
+   "sedes_mun": 8,
+   "km_via_aprox": 608.0
+  },
+  "19": {
+   "nombre": "Zamora Chinchipe",
+   "capital": "Zamora",
+   "poblados": 74,
+   "cab_parroquiales": 29,
+   "sedes_mun": 8,
+   "km_via_aprox": 948.0
+  },
+  "20": {
+   "nombre": "Galápagos",
+   "capital": "Puerto Baquerizo Moreno",
+   "poblados": 8,
+   "cab_parroquiales": 5,
+   "sedes_mun": 2,
+   "km_via_aprox": 243.0
+  },
+  "21": {
+   "nombre": "Sucumbíos",
+   "capital": "Nueva Loja",
+   "poblados": 95,
+   "cab_parroquiales": 31,
+   "sedes_mun": 6,
+   "km_via_aprox": 1488.0
+  },
+  "22": {
+   "nombre": "Orellana",
+   "capital": "Francisco De Orellana",
+   "poblados": 47,
+   "cab_parroquiales": 28,
+   "sedes_mun": 3,
+   "km_via_aprox": 1110.0
+  },
+  "23": {
+   "nombre": "Santo Domingo",
+   "capital": "Santo Domingo",
+   "poblados": 12,
+   "cab_parroquiales": 10,
+   "sedes_mun": 1,
+   "km_via_aprox": 700.0
+  },
+  "24": {
+   "nombre": "Santa Elena",
+   "capital": "Santa Elena",
+   "poblados": 11,
+   "cab_parroquiales": 8,
+   "sedes_mun": 2,
+   "km_via_aprox": 632.0
+  }
+ },
+ "flujos_modelo": {
+  "total": 1332.0,
+  "pares": 506
+ },
+ "flujos_filtrados": {
+  "pares_total": 506,
+  "pares_mostrados": 65,
+  "umbral_p90": 5.524,
+  "pct_flujo_retenido": 63.4
+ },
+ "bundling": {
+  "celdas_tinta_rectas": 3050,
+  "celdas_tinta_fdeb": 2244,
+  "reduccion_pct": 26.4,
+  "aristas": 253,
+  "aristas_con_flecha": 65,
+  "longitud_media_rectas_km": 181.3,
+  "longitud_media_fdeb_km": 188.4
+ },
+ "maup": [
+  {
+   "celda_km": 10.0,
+   "celdas_con_via": 1732,
+   "dens_mediana_m_km2": 151.0,
+   "dens_p90": 290.0,
+   "dens_max": 574.0,
+   "cv": 0.6
+  },
+  {
+   "celda_km": 25.0,
+   "celdas_con_via": 373,
+   "dens_mediana_m_km2": 120.0,
+   "dens_p90": 219.0,
+   "dens_max": 344.0,
+   "cv": 0.63
+  },
+  {
+   "celda_km": 50.0,
+   "celdas_con_via": 118,
+   "dens_mediana_m_km2": 85.0,
+   "dens_p90": 186.0,
+   "dens_max": 258.0,
+   "cv": 0.72
+  }
+ ],
+ "sens_beta": [
+  {
+   "beta": 1.0,
+   "flujos": 70,
+   "retenido_pct": 41.4,
+   "dist_media_km": 116.0,
+   "spearman_vs_b2": 0.915,
+   "flujo_mayor": "Loja → Zamora"
+  },
+  {
+   "beta": 1.5,
+   "flujos": 67,
+   "retenido_pct": 52.4,
+   "dist_media_km": 104.0,
+   "spearman_vs_b2": 0.98,
+   "flujo_mayor": "Loja → Zamora"
+  },
+  {
+   "beta": 2.0,
+   "flujos": 65,
+   "retenido_pct": 63.4,
+   "dist_media_km": 100.0,
+   "spearman_vs_b2": 1.0,
+   "flujo_mayor": "Loja → Zamora"
+  },
+  {
+   "beta": 2.5,
+   "flujos": 62,
+   "retenido_pct": 71.7,
+   "dist_media_km": 97.0,
+   "spearman_vs_b2": 0.987,
+   "flujo_mayor": "Loja → Zamora"
+  },
+  {
+   "beta": 3.0,
+   "flujos": 62,
+   "retenido_pct": 78.9,
+   "dist_media_km": 95.0,
+   "spearman_vs_b2": 0.96,
+   "flujo_mayor": "Loja → Zamora"
+  }
+ ],
+ "top_flujos": [
+  [
+   "Loja",
+   "Zamora",
+   109.04
+  ],
+  [
+   "Zamora",
+   "Loja",
+   57.66
+  ],
+  [
+   "Cuenca",
+   "Azogues",
+   57.0
+  ],
+  [
+   "Nueva Loja",
+   "Francisco De Orellana",
+   42.02
+  ],
+  [
+   "Azogues",
+   "Cuenca",
+   25.06
+  ],
+  [
+   "Tulcán",
+   "San Miguel De Ibarra",
+   24.42
+  ],
+  [
+   "Guayaquil",
+   "Babahoyo",
+   20.26
+  ],
+  [
+   "Riobamba",
+   "Guaranda",
+   19.85
+  ]
+ ]
+}
